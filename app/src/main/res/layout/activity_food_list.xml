@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/white"
+    android:paddingStart="20dp"
+    android:paddingEnd="20dp"
+    android:paddingBottom="16dp"
+    android:paddingTop="48dp">
+
+    <!-- Header Image -->
+    <ImageView
+        android:layout_width="160dp"
+        android:layout_height="140dp"
+        android:src="@drawable/food"
+        android:layout_gravity="center"
+        android:contentDescription="Food Illustration"
+        android:scaleType="fitCenter"
+        android:layout_marginBottom="12dp"/>
+
+    <!-- Header -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Recommended Foods"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="@color/primary"
+        android:layout_gravity="center"/>
+
+    <!-- Subtitle -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Based on your BMI category"
+        android:textSize="14sp"
+        android:textColor="#777777"
+        android:layout_gravity="center"
+        android:layout_marginTop="4dp"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Food List -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerFood"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:textColor="@color/black"/>
+    <!-- Refresh Button -->
+    <Button
+        android:id="@+id/btnRefreshMenu"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Refresh Menu"
+        android:textAllCaps="false"
+        android:backgroundTint="@color/primary"
+        android:textColor="@color/white"
+        android:layout_marginTop="12dp"
+        android:layout_marginBottom="8dp"/>
+</LinearLayout>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="14dp"
+    android:layout_marginBottom="8dp">
+
+    <!-- Meal Heading (Breakfast / Lunch etc) -->
+    <TextView
+        android:id="@+id/tvFoodName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🍳 Breakfast"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="@color/primary" />
+
+    <!-- Food Items -->
+    <TextView
+        android:id="@+id/tvFoodCalories"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Oats (200 kcal), Fruit"
+        android:textSize="14sp"
+        android:textColor="#222222"
+        android:layout_marginTop="4dp"/>
+</LinearLayout>

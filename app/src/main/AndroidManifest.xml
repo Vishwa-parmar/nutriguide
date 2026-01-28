@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="NutriGuide"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.NutriGuide">
+        <activity
+            android:name=".activities.IntroActivity"
+            android:exported="false" />
+
+        <!-- Splash Screen -->
+        <activity
+            android:name=".activities.SplashActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity> <!-- Other screens -->
+        <activity android:name=".activities.UserDetailsActivity" />
+        <activity android:name=".activities.BMIActivity" />
+        <activity android:name=".activities.FoodListActivity" />
+        <activity android:name=".activities.CalorieTrackerActivity" />
+    </application>
+
+</manifest>
